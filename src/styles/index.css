@@ -1,0 +1,11 @@
+/* Everything the components need, for a project that copies this folder by hand. */
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./shadcn.css";
+@import "./aeztora.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-sans);
+}

@@ -1,0 +1,30 @@
+{
+  "name": "aeztora",
+  "version": "0.1.1",
+  "description": "Add Aeztora UI components and blocks to your React project with one command.",
+  "license": "MIT",
+  "homepage": "https://www.aeztora.com",
+  "keywords": ["react", "components", "ui", "blocks", "tailwindcss", "shadcn"],
+  "type": "module",
+  "bin": {
+    "aeztora": "dist/index.js"
+  },
+  "files": ["dist"],
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "types": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test \"tests/*.test.ts\"",
+    "prepack": "npm run build",
+    "prepublishOnly": "node scripts/check-release.mjs"
+  },
+  "dependencies": {
+    "shadcn": "^4.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "typescript": "^5.9.3"
+  }
+}
